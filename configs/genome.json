@@ -1,0 +1,21 @@
+{
+  "data_root": "../data",
+  "result_root": "../data",
+  "output_root": "../results",
+  "datasets": [
+    {"dataset": "Genome", "query_task": "query_minlen1_sel0to10pct"},
+    {"dataset": "Genome", "query_task": "query_minlen1_sel10to40pct"}
+  ],
+  "build": {
+    "backend": "cuda", "cuda_arch": "native",
+    "tau": 500, "M": 32, "delta": 4, "kappa": 4,
+    "Lbuild": 100, "alpha": 1.2, "inter_ef": 32, "build_threads": 60,
+    "streams": 4, "batch_points": 32768, "warps": 4, "iterations": 4
+  },
+  "search": {
+    "K": 10, "num_threads": 100, "sigma": 8, "seed": 42,
+    "Lsearch": [100, 200, 300, 400, 500, 600, 700, 800, 900, 1000,
+                2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000, 10000,
+                11000, 12000, 13000, 14000, 15000, 16000, 17000, 18000, 19000, 20000]
+  }
+}
