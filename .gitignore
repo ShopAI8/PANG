@@ -3,7 +3,6 @@
 /.venv/
 __pycache__/
 *.py[cod]
-*.pdf
 *.bin
 *.fvecs
 *.log
